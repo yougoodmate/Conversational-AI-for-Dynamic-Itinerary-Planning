@@ -1,0 +1,48 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^13.0.2
+  permission_handler: ^10.2.0
+  url_launcher: ^6.3.1
+  cached_network_image: ^3.2.3
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.5
+  shared_preferences: ^2.3.3
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brihadeeswarar_temple.jpg
+    - assets/meenakshi_temple.jpg
+    - assets/shore_temple.jpg
+    - assets/gangaikonda_cholapuram.jpg
+    - assets/airavatesvara_temple.jpg
+    - assets/ramanathaswamy_temple.jpg
+    - assets/nataraja_temple.jpg
+    - assets/thirumalai_nayakkar_palace.jpg
+    - assets/vellore_fort.jpg
+    - assets/padmanabhapuram_palace.jpg
+    - assets/mahabalipuram_rathas.jpg
+    - assets/arunachaleswarar_temple.jpg
+    - assets/chettinad_mansions.jpg
+    - assets/tranquebar.jpg
+    - assets/kallanai_dam.jpg
+
+
+  
